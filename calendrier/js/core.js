@@ -146,7 +146,7 @@ function weekLabels() { var out = []; for (var i = 0; i < 7; i++) out.push(DAYS_
 var FIXED_EVENTS = [
   // Commence la veille au soir et finit le lendemain à 4 h (une fin avant le début = le lendemain).
   // Soirs du dimanche au jeudi : pas les nuits du vendredi au samedi ni du samedi au dimanche.
-  { id: "fixe-dormir", title: "Dormir", date: "2020-01-01", start: "23:30", end: "04:00", rule: "sunthu", lock: true, color: COLORS[4] },
+  { id: "fixe-dormir", title: "Dormir", date: "2020-01-01", start: "22:45", end: "04:00", rule: "sunthu", lock: true, color: COLORS[4] },
   { id: "fixe-revision", title: "Révision", date: "2020-01-01", start: "18:30", end: "19:30", rule: "weekdays", lock: true, color: COLORS[1] }
 ];
 var FIXED_IDS = {};
